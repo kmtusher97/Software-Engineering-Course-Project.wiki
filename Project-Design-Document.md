@@ -24,6 +24,7 @@ comparing with other contestant and looking other fellow contestants recent solv
 * Yes, we have talked to many trainers about the difficulty of keeping track of the contestants.
 We are also current contestants, so we understands the problems and what would be the appropriate
 solutions.
+* ![Participants over the years](https://drive.google.com/file/d/1ZapOyb-Y8veDqNRoRbJXhnuNRSQXZ77P/view?usp=sharing)
 
 ### 5. Project Management
 ***
