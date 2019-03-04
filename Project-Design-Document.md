@@ -1,3 +1,4 @@
+
 ### 1. Problem Definition & Background 
 ***
 Competitive programming is the best platform for creating quality programmers. Now a days all most every 
@@ -41,7 +42,30 @@ solutions.
 * **Risks:**
 * **Assumptions:**
 * **Software development process:**
-## 9. Team Details
-* **Team Members:**
-* **Communication Plan:** 
-     Slack, Trello.
+### 9. Team Details
+#### Team Members
+1. Kamrul Hasan <br>
+Project Manager <br>
+Class Roll: 51 <br>
+Department of Computer Science and Engineering <br>
+Jahangirnagar University<br><br>
+2. Md. Masum Bhuiyan <br>
+Database Designer <br>
+Class Roll: 39 <br>
+Department of Computer Science and Engineering<br>
+Jahangirnagar University<br><br>
+3. Md. Arafat Rahman<br>
+Back End and Scripting<br>
+Class Roll: 31<br>
+Department of Computer Science and Engineering<br>
+Jahangirnagar University<br><br>
+4. Meherunnesa Tania<br>
+Front End Developer<br>
+Class Roll: 6<br>
+Department of Computer Science and Engineering<br>
+Jahangirnagar University<br>
+#### Communication Plan
+Our main communication channel is slack.com. trello.com is also being used as a
+medium for evaluating one’s work by comments. We are using email addresses
+to communicate partially. Toogl.com is being used to look into deadlines of
+tasks being performed by the members.
