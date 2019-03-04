@@ -1,8 +1,12 @@
 ### 1. Problem Definition & Background
-    
+Competitive programming is the best platform for creating quality programmers. Now a days all most every university having computer science department are participating programming contests regularly. Perform better in these contests need better training. The training procedure is time consuming and tough task. On of the most painful task is tracking the performances of the contestants regularly. Because there are lot of online judges and contest sites. In an institution, there may be a lot of contestants having a lot accounts in various online judges. So trainers need an integrated system that contain all necessary data of the contestants and their performance history in different sites. This system solves the problem of trainers tracking the performance of contestants. Picking new contestants also a difficult task for the trainer since initially there is a lot of students he/she have to train. Checking each id of the online judges of the contestants is a really boring task. 
+
 ### 2. Proposed Solution Project Goal & Objectives
     
 ### 3. Plan of Work
+Agile method will be followed for developing this project.
+Spring MVC architecture will be followed for development.
+
 ### 4. Project Beneficiaries
 ### 5. Project Management
 * The Project Manager is Kamrul Hasan. 
