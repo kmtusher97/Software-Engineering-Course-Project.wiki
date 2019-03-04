@@ -1,6 +1,6 @@
-# Project Desing Document:
+# Project Desing Document
 
-## Name of the Project: Sport Programming Performance Tracker
+## Sport Programming Performance Tracker
 
 ## Problem Definition:
 
