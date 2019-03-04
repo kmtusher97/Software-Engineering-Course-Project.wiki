@@ -5,7 +5,10 @@ university having computer science department are participating programming cont
 
 ### 2. Proposed Solution Project Goal & Objectives
 ***
-Create an web application that will provide an integrated result of performance history of the contestants. The application will also create rank list of contestants in a certain duration of time.
+* Create an web application that will provide an integrated result of performance history of the contestants. 
+* The application will use API's of different online judges for collecting data.
+* The application will create rank list of contestants for a certain duration of time using the collected data.
+* It will also contain the training resources for competitive programming.
     
 ### 3. Plan of Work
 ***
