@@ -13,6 +13,18 @@ Create an web application that integrate
 * Spring MVC architecture will be followed for development.
 
 ### 4. Project Beneficiaries
+***
+* The beneficiaries of the project will be the trainers and the contestants. The trainers can
+observe the performances of the contestants on daily basis and the contestants can increase
+their performance and consistency.
+* The trainers will be able to evaluate competitive programmers performances collecting their
+data from online judges, create rank list, suggest team formations, compare between two individuals performance, notify about upcoming contest, news and events.
+* The contestants will be benefited by getting notification about contest form the trainer, 
+comparing with other contestant and looking other fellow contestants recent solved problems.
+* Yes, we have talked to many trainers about the difficulty of keeping track of the contestants.
+We are also current contestants, so we understands the problems and what would be the appropriate
+solutions.
+
 ### 5. Project Management
 ***
 * The Project Manager is Kamrul Hasan. 
