@@ -1,3 +1,3 @@
-## Vision Statement for Performance Tracker
+## Sport Programming Performance Tracker
 
 **The** Performance Tracker is a web application **that** evaluates competitive programmers performances collecting their data from online judges, creates rank list, suggests team formations, compares between two individuals performance,notifies  about  upcoming  contest,  news  and  events.   It  is  a  helping  hand **for** the trainers of competitive programmers of an institute **who** wants to evaluate competitive  programmers  performance  based  on  their  offline  problem  solving numbers,  online  and  offline  contests  performances  as  well  as  notify  training schedules. **Unlike** other  available  products  those  do  not  have  features  like creating rank list, suggesting team formations, comparing two competitive programmers performance **our** product has all those features elegantly designed, scalable, secure and easy to use.
