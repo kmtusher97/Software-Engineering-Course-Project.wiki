@@ -37,12 +37,16 @@ solutions.
 * Meherunnesa Tania will do the front end section basically HTML and CSS. Kamrul Hasan will also do this part.
 * Database section and Deployment will be managed by Masum Bhuiyan and Kamrul Hasan.
 ### 6. Project Monitoring & Evaluation
+***
 ### 7. Budget & Funding Plan
+***
 ### 8. Risk, Assumptions, Software Development Process
+***
 * **Risks:**
 * **Assumptions:**
 * **Software development process:**
 ### 9. Team Details
+***
 #### Team Members
 1. Kamrul Hasan <br>
 Project Manager <br>
