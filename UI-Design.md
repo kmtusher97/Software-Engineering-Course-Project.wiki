@@ -2,4 +2,4 @@
 ***
 #### Start Page
 ***
-![Login](Resources/Images/Start.jpg)
+![Login](Resources/Images/Start.JPG)
