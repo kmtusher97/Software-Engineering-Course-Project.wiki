@@ -2,4 +2,6 @@
 ***
 #### Start Page
 ***
-![Login](Resources/Images/STARTPAGE.JPG)
+![Login](Resources/Images/StartPage.png)
+![Login](Resources/Images/LoginPage.png)
+![Login](Resources/Images/Register.png)
