@@ -7,13 +7,14 @@
    * modification history.
 
    Example:
+   ```
    /* 
     * module’s name: function
     * module’s definition: what it actually does 
     * created on December 31, 1959 
     * author’s name: Araf Rahman
     * modified by: Masum Bhuiyan on January 19, 2019( and what was modified )
-    */ 
+    */
 3. Naming Conventions for variables:
    * All variable names should be intuitive
    * Collection of variables such that array, list must use plural forms i.e. int[] ages;
@@ -32,16 +33,17 @@
 11. Tab size will be 4
 12. Font will be courier new
 
-**An example of a standard code is given below(without commenting): **
+**An example of a standard code is given below:**
 
-`public class ExampleMinNumber {
+```public class CodingStandards {
     public static void main(String[] args) {
 
-        int number1 = 5, number2 = 10;
+        int number1 = 5;
+        int number2 = 10;
         int minimumNumber =  giveMinimum(number1, number2);
         System.out.println(minimumNumber);
 
-    }
+     }
 
 
     /*
@@ -50,10 +52,10 @@
      * author’s name: Masum Bhuiyan
      * created on: January 15, 2019
      */
-    public static int giveMinimum(int number1, int number2) {
-        return min(number1, number2);
-    }
+     public static int giveMinimum(int number1, int number2) {
+         return min(number1, number2);
+     }
 }
-`
+```
 
 
