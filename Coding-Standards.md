@@ -34,26 +34,26 @@
 
 **An example of a standard code is given below(without commenting): **
 
-public class ExampleMinNumber {
+`public class ExampleMinNumber {
     public static void main(String[] args) {
-	
-        int number1 = 5;
-        int number2 = 10;
+
+        int number1 = 5, number2 = 10;
         int minimumNumber =  giveMinimum(number1, number2);
         System.out.println(minimumNumber);
 
-   }
-   
-   /*
-    * method name: giveMinimum
-    * method definition: returns the minimum between two integers 
-    * author’s name: Masum Bhuiyan
-    * created on: January 15, 2019  
-    */
-    public static int giveMinimum(int number1, int number2) {
- 	return min(number1, number2);
     }
- }
 
+
+    /*
+     * method name: giveMinimum
+     * method definition: returns the minimum between two integers
+     * author’s name: Masum Bhuiyan
+     * created on: January 15, 2019
+     */
+    public static int giveMinimum(int number1, int number2) {
+        return min(number1, number2);
+    }
+}
+`
 
 
